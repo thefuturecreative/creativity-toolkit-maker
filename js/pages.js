@@ -152,8 +152,8 @@ function renderPage2(state) {
 function renderPage3(state) {
   const mindset = getMindset(state);
   const heading = mindset
-    ? `Bringing the ${mindset.name} Disposition Into the Lesson`
-    : "Bringing the Disposition Into the Lesson";
+    ? `Strategies for Nurturing the ${mindset.name} Disposition`
+    : "Strategies for Nurturing the Disposition";
   const body = `
     ${eyebrow("Integrating the Disposition")}
     <h1 class="page-title">${escapeHtml(heading)}</h1>
@@ -195,7 +195,7 @@ function renderPage4(state) {
 
   const body = `
     ${eyebrow("Making It Happen")}
-    <h1 class="page-title">Making It Happen</h1>
+    <h1 class="page-title">What do we need to know</h1>
     <section class="content-block">
       <h2 class="content-block__heading">Time Required</h2>
       <div class="content-block__body">${timeValue ? escapeHtml(timeValue) : emptyState("Not specified.")}</div>
@@ -226,7 +226,7 @@ function renderPage5(state) {
         : "Based on the shared";
   const body = `
     ${eyebrow("Words of Wisdom")}
-    <h1 class="page-title">Words of Wisdom</h1>
+    <h1 class="page-title">Lessons Learned Through Experience</h1>
     <p class="page-subheading">${teacherPossessive} experience, what should another Evergreen teacher know before trying this lesson or project?</p>
     <ol class="wisdom-list">
       ${wisdomItems.length
