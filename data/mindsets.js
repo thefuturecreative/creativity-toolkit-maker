@@ -1,10 +1,8 @@
 /**
- * Central data source for the five Evergreen creativity dispositions.
- * (Internal names such as MINDSETS keep their original spelling so saved
- * entries and imported files continue to work.)
+ * Central data source for the five Evergreen creativity mindsets.
  * Every color, label, descriptor, tagline, and teacher-facing guidance
  * string used throughout the app and the exported publication pages is
- * read from this object — nothing about a disposition should be hard-coded
+ * read from this object — nothing about a mindset should be hard-coded
  * or duplicated anywhere else.
  */
 const MINDSETS = {
@@ -61,7 +59,7 @@ const MINDSETS = {
   },
 };
 
-// Display order used everywhere the five dispositions are listed as choices.
+// Display order used everywhere the five mindsets are listed as choices.
 const MINDSET_ORDER = [
   "imaginative",
   "inquisitive",

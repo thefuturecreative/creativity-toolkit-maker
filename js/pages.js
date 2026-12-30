@@ -98,8 +98,8 @@ function renderPage1(state) {
 
   const body = `
     <div class="cover-band">
-      <p class="cover-band__label">Creativity Disposition</p>
-      <p class="cover-band__name">${mindset ? escapeHtml(mindset.name.toUpperCase()) : "Select a Disposition"}</p>
+      <p class="cover-band__label">Creativity Mindset</p>
+      <p class="cover-band__name">${mindset ? escapeHtml(mindset.name.toUpperCase()) : "Select a Mindset"}</p>
       <p class="cover-band__descriptor">${mindset ? escapeHtml(mindset.descriptor) : ""}</p>
     </div>
     <div class="cover-body">
@@ -148,14 +148,14 @@ function renderPage2(state) {
   return pageShell(2, mindset, body);
 }
 
-// ---------- PAGE 3 — INTEGRATING THE DISPOSITION ----------
+// ---------- PAGE 3 — INTEGRATING THE MINDSET ----------
 function renderPage3(state) {
   const mindset = getMindset(state);
   const heading = mindset
-    ? `Strategies for Nurturing the ${mindset.name} Disposition`
-    : "Strategies for Nurturing the Disposition";
+    ? `Strategies for Nurturing the ${mindset.name} Mindset`
+    : "Strategies for Nurturing the Mindset";
   const body = `
-    ${eyebrow("Integrating the Disposition")}
+    ${eyebrow("Integrating the Mindset")}
     <h1 class="page-title">${escapeHtml(heading)}</h1>
     ${mindset ? `
     <div class="mindset-badge">
@@ -163,7 +163,7 @@ function renderPage3(state) {
       <span class="mindset-badge__descriptor">${escapeHtml(mindset.descriptor)}</span>
     </div>` : ""}
     <section class="content-block content-block--feature">
-      <div class="content-block__body content-block__body--feature">${textToParagraphs(state.integration) || emptyState("A description of how this disposition was nurtured will appear here.")}</div>
+      <div class="content-block__body content-block__body--feature">${textToParagraphs(state.integration) || emptyState("A description of how this mindset was nurtured will appear here.")}</div>
     </section>`;
   return pageShell(3, mindset, body);
 }
